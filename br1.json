@@ -1,16 +1,16 @@
 {
   "matches": [
     {
-      "match_id": 1686,
-      "date": "2026-11-21",
-      "time": "22:30",
-      "week": 36,
-      "stadium": "Allianz Parque",
-      "importance_score": 4.9,
+      "match_id": 1696,
+      "date": "2026-11-29",
+      "time": "22:00",
+      "week": 37,
+      "stadium": "Couto Pereira",
+      "importance_score": 4.6,
       "home_team": {
-        "name": "Palmeiras",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_palm.png",
-        "colors": ["#037942", "#FFFFFF"]
+        "name": "Coritiba",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_coritiba.png",
+        "colors": ["#006437", "#FFFFFF"]
       },
       "away_team": {
         "name": "Flamengo",
@@ -19,141 +19,33 @@
       }
     },
     {
-      "match_id": 1687,
-      "date": "2026-11-21",
-      "time": "23:30",
-      "week": 36,
-      "stadium": "Arena Fonte Nova",
-      "importance_score": 4.2,
-      "home_team": {
-        "name": "Bahia",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_bahia.png",
-        "colors": ["#0056A6", "#D9001C"]
-      },
-      "away_team": {
-        "name": "Coritiba",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_coritiba.png",
-        "colors": ["#006437", "#FFFFFF"]
-      }
-    },
-    {
-      "match_id": 1688,
-      "date": "2026-11-22",
-      "time": "03:00",
-      "week": 36,
-      "stadium": "Arena Condá",
-      "importance_score": 4.3,
-      "home_team": {
-        "name": "Chapecoense",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_chapecoense.png",
-        "colors": ["#006437", "#FFFFFF"]
-      },
-      "away_team": {
-        "name": "Cruzeiro",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_cruzeiro.png",
-        "colors": ["#0033A0", "#FFFFFF"]
-      }
-    },
-    {
-      "match_id": 1689,
-      "date": "2026-11-22",
+      "match_id": 1697,
+      "date": "2026-11-29",
       "time": "22:00",
-      "week": 36,
-      "stadium": "Arena da Baixada",
-      "importance_score": 4.2,
-      "home_team": {
-        "name": "Athletico",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_paranaense.png",
-        "colors": ["#D10000", "#000000"]
-      },
-      "away_team": {
-        "name": "Remo",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_remo.png",
-        "colors": ["#0033A0", "#FFFFFF"]
-      }
-    },
-    {
-      "match_id": 1690,
-      "date": "2026-11-23",
-      "time": "00:30",
-      "week": 36,
-      "stadium": "Maracanã",
-      "importance_score": 4.5,
-      "home_team": {
-        "name": "Fluminense",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_fluminense.png",
-        "colors": ["#7F0019", "#1C5A3F"]
-      },
-      "away_team": {
-        "name": "Mirassol",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_mirassol.png",
-        "colors": ["#FFCC00", "#00923F"]
-      }
-    },
-    {
-      "match_id": 1691,
-      "date": "2026-11-23",
-      "time": "01:30",
-      "week": 36,
-      "stadium": "Nabi Abi Chedid",
+      "week": 37,
+      "stadium": "Barradão",
       "importance_score": 4.1,
       "home_team": {
-        "name": "Bragantino",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_bragantino.png",
-        "colors": ["#FFFFFF", "#D40019"]
-      },
-      "away_team": {
-        "name": "Vasco",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_vdgama.png",
-        "colors": ["#000000", "#FFFFFF"]
-      }
-    },
-    {
-      "match_id": 1692,
-      "date": "2026-11-24",
-      "time": "01:30",
-      "week": 36,
-      "stadium": "Beira-Rio",
-      "importance_score": 4.0,
-      "home_team": {
-        "name": "SC Inter",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_internacional.png",
-        "colors": ["#D00000", "#FFFFFF"]
-      },
-      "away_team": {
         "name": "Vitória",
         "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_vitoria.png",
         "colors": ["#D10000", "#000000"]
-      }
-    },
-    {
-      "match_id": 1693,
-      "date": "2026-11-24",
-      "time": "02:00",
-      "week": 36,
-      "stadium": "Nilton Santos",
-      "importance_score": 4.2,
-      "home_team": {
-        "name": "Botafogo",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_bota.png",
-        "colors": ["#000000", "#FFFFFF"]
       },
       "away_team": {
-        "name": "São Paulo",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_sp.png",
-        "colors": ["#C00000", "#000000"]
+        "name": "Santos",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_santos.png",
+        "colors": ["#000000", "#FFFFFF"]
       }
     },
     {
-      "match_id": 1694,
-      "date": "2026-11-24",
-      "time": "03:00",
-      "week": 36,
-      "stadium": "Vila Belmiro",
-      "importance_score": 4.0,
+      "match_id": 1698,
+      "date": "2026-11-30",
+      "time": "00:30",
+      "week": 37,
+      "stadium": "Neo Química Arena",
+      "importance_score": 4.5,
       "home_team": {
-        "name": "Santos",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_santos.png",
+        "name": "Corinthians",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_corint.png",
         "colors": ["#000000", "#FFFFFF"]
       },
       "away_team": {
@@ -163,20 +55,56 @@
       }
     },
     {
-      "match_id": 1695,
-      "date": "2026-11-26",
-      "time": "02:00",
-      "week": 36,
-      "stadium": "Arena MRV",
+      "match_id": 1699,
+      "date": "2026-11-30",
+      "time": "00:30",
+      "week": 37,
+      "stadium": "José Maria de Campos Maia",
+      "importance_score": 4.2,
+      "home_team": {
+        "name": "Mirassol",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_mirassol.png",
+        "colors": ["#FFCC00", "#00923F"]
+      },
+      "away_team": {
+        "name": "Athletico",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_paranaense.png",
+        "colors": ["#D10000", "#000000"]
+      }
+    },
+    {
+      "match_id": 1700,
+      "date": "2026-11-30",
+      "time": "00:30",
+      "week": 37,
+      "stadium": "Beira-Rio",
       "importance_score": 4.3,
+      "home_team": {
+        "name": "SC Inter",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_internacional.png",
+        "colors": ["#D00000", "#FFFFFF"]
+      },
+      "away_team": {
+        "name": "Bragantino",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_bragantino.png",
+        "colors": ["#FFFFFF", "#D40019"]
+      }
+    },
+    {
+      "match_id": 1701,
+      "date": "2026-11-30",
+      "time": "01:30",
+      "week": 37,
+      "stadium": "Arena MRV",
+      "importance_score": 4.4,
       "home_team": {
         "name": "Atlético-MG",
         "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_mineiro.png",
         "colors": ["#000000", "#FFFFFF"]
       },
       "away_team": {
-        "name": "Corinthians",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_corint.png",
+        "name": "Vasco",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_vdgama.png",
         "colors": ["#000000", "#FFFFFF"]
       }
     }
