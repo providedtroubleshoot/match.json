@@ -1,88 +1,16 @@
 {
   "matches": [
     {
-      "match_id": 5524,
-      "date": "2026-12-11",
-      "time": "23:00",
-      "week": 16,
-      "stadium": "Martínez Valero",
-      "importance_score": 7.3,
+      "match_id": 5534,
+      "date": "2026-12-19",
+      "time": "16:00",
+      "week": 17,
+      "stadium": "Ramón Sánchez-Pizjuán",
+      "importance_score": 7.7,
       "home_team": {
-        "name": "Elche",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_elche.png",
-        "colors": ["#FFFFFF", "#00954C"]
-      },
-      "away_team": {
         "name": "Sevilla",
         "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_sev.png",
         "colors": ["#FF0000", "#FFFFFF"]
-      }
-    },
-    {
-      "match_id": 5525,
-      "date": "2026-12-12",
-      "time": "16:00",
-      "week": 16,
-      "stadium": "Ciutat de València",
-      "importance_score": 6.8,
-      "home_team": {
-        "name": "Levante",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_levante.png",
-        "colors": ["#002F6C", "#C8102E"]
-      },
-      "away_team": {
-        "name": "Alavés",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_alaves.png",
-        "colors": ["#0033A0", "#FFFFFF"]
-      }
-    },
-    {
-      "match_id": 5526,
-      "date": "2026-12-12",
-      "time": "18:15",
-      "week": 16,
-      "stadium": "Estadio de la Cerámica",
-      "importance_score": 7.4,
-      "home_team": {
-        "name": "Villarreal",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_villarreal.png",
-        "colors": ["#FFF200", "#1D42BA"]
-      },
-      "away_team": {
-        "name": "Rayo",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_rayo.png",
-        "colors": ["#FFFFFF", "#D50032"]
-      }
-    },
-    {
-      "match_id": 5527,
-      "date": "2026-12-12",
-      "time": "20:30",
-      "week": 16,
-      "stadium": "La Rosaleda",
-      "importance_score": 8.5,
-      "home_team": {
-        "name": "Málaga",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_malaga.png",
-        "colors": ["#009FE3", "#FFFFFF"]
-      },
-      "away_team": {
-        "name": "Barcelona",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_brc.png",
-        "colors": ["#A50044", "#004D98"]
-      }
-    },
-    {
-      "match_id": 5528,
-      "date": "2026-12-12",
-      "time": "23:00",
-      "week": 16,
-      "stadium": "Estadio de La Cartuja",
-      "importance_score": 7.8,
-      "home_team": {
-        "name": "Real Betis",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_betis.png",
-        "colors": ["#0BB363", "#FFFFFF"]
       },
       "away_team": {
         "name": "Racing",
@@ -91,93 +19,165 @@
       }
     },
     {
-      "match_id": 5529,
-      "date": "2026-12-13",
-      "time": "16:00",
-      "week": 16,
-      "stadium": "Riyadh Air Metropolitano",
-      "importance_score": 8.6,
+      "match_id": 5535,
+      "date": "2026-12-19",
+      "time": "18:15",
+      "week": 17,
+      "stadium": "Mestalla",
+      "importance_score": 7.3,
       "home_team": {
-        "name": "Atletico Madrid",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_atm.png",
-        "colors": ["#CB3524", "#FFFFFF"]
-      },
-      "away_team": {
         "name": "Valencia",
         "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_valencia.png",
         "colors": ["#F5941D", "#000000"]
+      },
+      "away_team": {
+        "name": "Espanyol",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_espanyol.png",
+        "colors": ["#0070BB", "#FFFFFF"]
       }
     },
     {
-      "match_id": 5530,
-      "date": "2026-12-13",
+      "match_id": 5536,
+      "date": "2026-12-19",
+      "time": "20:30",
+      "week": 17,
+      "stadium": "El Sadar",
+      "importance_score": 7.4,
+      "home_team": {
+        "name": "Osasuna",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_osasuna.png",
+        "colors": ["#D50032", "#0033A0"]
+      },
+      "away_team": {
+        "name": "Villarreal",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_villarreal.png",
+        "colors": ["#FFF200", "#1D42BA"]
+      }
+    },
+    {
+      "match_id": 5537,
+      "date": "2026-12-19",
+      "time": "23:00",
+      "week": 17,
+      "stadium": "Spotify Camp Nou",
+      "importance_score": 8.9,
+      "home_team": {
+        "name": "Barcelona",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_brc.png",
+        "colors": ["#A50044", "#004D98"]
+      },
+      "away_team": {
+        "name": "Sociedad",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_sociedad.png",
+        "colors": ["#005BAC", "#FFFFFF"]
+      }
+    },
+    {
+      "match_id": 5538,
+      "date": "2026-12-20",
+      "time": "16:00",
+      "week": 17,
+      "stadium": "Campo de Vallecas",
+      "importance_score": 6.7,
+      "home_team": {
+        "name": "Rayo",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_rayo.png",
+        "colors": ["#FFFFFF", "#D50032"]
+      },
+      "away_team": {
+        "name": "Málaga",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_malaga.png",
+        "colors": ["#009FE3", "#FFFFFF"]
+      }
+    },
+    {
+      "match_id": 5539,
+      "date": "2026-12-20",
       "time": "18:15",
-      "week": 16,
+      "week": 17,
+      "stadium": "Abanca-Balaídos",
+      "importance_score": 8.2,
+      "home_team": {
+        "name": "Celta Vigo",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_celta.png",
+        "colors": ["#8ECEF2", "#DC143C"]
+      },
+      "away_team": {
+        "name": "Atletico Madrid",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_atm.png",
+        "colors": ["#CB3524", "#FFFFFF"]
+      }
+    },
+    {
+      "match_id": 5540,
+      "date": "2026-12-20",
+      "time": "20:30",
+      "week": 17,
+      "stadium": "Mendizorroza",
+      "importance_score": 6.9,
+      "home_team": {
+        "name": "Alavés",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_alaves.png",
+        "colors": ["#0033A0", "#FFFFFF"]
+      },
+      "away_team": {
+        "name": "Elche",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_elche.png",
+        "colors": ["#FFFFFF", "#00954C"]
+      }
+    },
+    {
+      "match_id": 5541,
+      "date": "2026-12-20",
+      "time": "20:30",
+      "week": 17,
+      "stadium": "Coliseum",
+      "importance_score": 6.8,
+      "home_team": {
+        "name": "Getafe",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_getafe.png",
+        "colors": ["#0054A6", "#D50032"]
+      },
+      "away_team": {
+        "name": "Levante",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_levante.png",
+        "colors": ["#002F6C", "#C8102E"]
+      }
+    },
+    {
+      "match_id": 5542,
+      "date": "2026-12-20",
+      "time": "23:00",
+      "week": 17,
       "stadium": "Estadio ABANCA-Riazor",
-      "importance_score": 7.7,
+      "importance_score": 8.8,
       "home_team": {
         "name": "Dep. A Coruña",
         "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_deportivo.png",
         "colors": ["#1E4AA8", "#FFFFFF"]
       },
       "away_team": {
-        "name": "Athletic Bilbao",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_bilbao.png",
-        "colors": ["#EE2737", "#FFFFFF"]
-      }
-    },
-    {
-      "match_id": 5531,
-      "date": "2026-12-13",
-      "time": "20:30",
-      "week": 16,
-      "stadium": "Reale Arena",
-      "importance_score": 7.2,
-      "home_team": {
-        "name": "Sociedad",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_sociedad.png",
-        "colors": ["#005BAC", "#FFFFFF"]
-      },
-      "away_team": {
-        "name": "Getafe",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_getafe.png",
-        "colors": ["#0054A6", "#D50032"]
-      }
-    },
-    {
-      "match_id": 5532,
-      "date": "2026-12-13",
-      "time": "23:00",
-      "week": 16,
-      "stadium": "Santiago Bernabéu",
-      "importance_score": 8.7,
-      "home_team": {
         "name": "Real Madrid",
         "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_rma.png",
         "colors": ["#FFFFFF", "#FEBE10"]
-      },
-      "away_team": {
-        "name": "Osasuna",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_osasuna.png",
-        "colors": ["#D50032", "#0033A0"]
       }
     },
     {
-      "match_id": 5533,
-      "date": "2026-12-14",
+      "match_id": 5543,
+      "date": "2026-12-21",
       "time": "23:00",
-      "week": 16,
-      "stadium": "RCDE Stadium",
-      "importance_score": 7.0,
+      "week": 17,
+      "stadium": "San Mamés",
+      "importance_score": 8.5,
       "home_team": {
-        "name": "Espanyol",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_espanyol.png",
-        "colors": ["#0070BB", "#FFFFFF"]
+        "name": "Athletic Bilbao",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_bilbao.png",
+        "colors": ["#EE2737", "#FFFFFF"]
       },
       "away_team": {
-        "name": "Celta Vigo",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_celta.png",
-        "colors": ["#8ECEF2", "#DC143C"]
+        "name": "Real Betis",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_betis.png",
+        "colors": ["#0BB363", "#FFFFFF"]
       }
     }
   ]
