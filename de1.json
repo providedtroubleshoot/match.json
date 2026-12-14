@@ -1,106 +1,34 @@
 {
   "matches": [
     {
-      "match_id": "6301",
-      "date": "2026-12-11",
+      "match_id": "6310",
+      "date": "2026-12-18",
       "time": "22:30",
-      "week": 13,
-      "stadium": "Volksparkstadion",
-      "importance_score": 80,
+      "week": 14,
+      "stadium": "Allianz Arena",
+      "importance_score": 89,
       "home_team": {
-        "name": "Hamburg",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_hamburg.png",
-        "colors": ["#004B9B", "#FFFFFF"]
+        "name": "Bayern Münih",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_bayern.png",
+        "colors": ["#DC052D", "#FFFFFF"]
       },
       "away_team": {
-        "name": "Schalke",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_schalke.png",
-        "colors": ["#004D9D", "#FFFFFF"]
+        "name": "Bremen",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_werder.png",
+        "colors": ["#008B45", "#FFFFFF"]
       }
     },
     {
-      "match_id": "6302",
-      "date": "2026-12-12",
+      "match_id": "6311",
+      "date": "2026-12-19",
       "time": "17:30",
-      "week": 13,
-      "stadium": "Signal Iduna Park",
-      "importance_score": 85,
+      "week": 14,
+      "stadium": "BayArena",
+      "importance_score": 88,
       "home_team": {
-        "name": "Dortmund",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_bvb.png",
-        "colors": ["#FDE100", "#000000"]
-      },
-      "away_team": {
-        "name": "Augsburg",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_augsburg.png",
-        "colors": ["#BA3733", "#FFFFFF"]
-      }
-    },
-    {
-      "match_id": "6303",
-      "date": "2026-12-12",
-      "time": "17:30",
-      "week": 13,
-      "stadium": "MHPArena",
-      "importance_score": 74,
-      "home_team": {
-        "name": "Stuttgart",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_stuttgart.png",
-        "colors": ["#E32219", "#FFFFFF"]
-      },
-      "away_team": {
-        "name": "U. Berlin",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_berlin.png",
-        "colors": ["#E3000B", "#FFFFFF"]
-      }
-    },
-    {
-      "match_id": "6304",
-      "date": "2026-12-12",
-      "time": "17:30",
-      "week": 13,
-      "stadium": "RheinEnergieStadion",
-      "importance_score": 81,
-      "home_team": {
-        "name": "Köln",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_köln.png",
-        "colors": ["#ED1C24", "#FFFFFF"]
-      },
-      "away_team": {
-        "name": "Leipzig",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_rbl.png",
-        "colors": ["#DD0741", "#FFFFFF"]
-      }
-    },
-    {
-      "match_id": "6305",
-      "date": "2026-12-12",
-      "time": "17:30",
-      "week": 13,
-      "stadium": "Home Deluxe Arena",
-      "importance_score": 68,
-      "home_team": {
-        "name": "Paderborn",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_paderborn.png",
-        "colors": ["#005CA9", "#000000"]
-      },
-      "away_team": {
-        "name": "SV Elversberg",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_elversberg.png",
-        "colors": ["#000000", "#FFFFFF"]
-      }
-    },
-    {
-      "match_id": "6306",
-      "date": "2026-12-12",
-      "time": "20:30",
-      "week": 13,
-      "stadium": "Borussia-Park",
-      "importance_score": 79,
-      "home_team": {
-        "name": "Gladbach",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_bmg.png",
-        "colors": ["#000000", "#FFFFFF"]
+        "name": "Leverkusen",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_b04.png",
+        "colors": ["#E32219", "#000000"]
       },
       "away_team": {
         "name": "Frankfurt",
@@ -109,57 +37,129 @@
       }
     },
     {
-      "match_id": "6307",
-      "date": "2026-12-13",
+      "match_id": "6312",
+      "date": "2026-12-19",
       "time": "17:30",
-      "week": 13,
+      "week": 14,
+      "stadium": "WWK Arena",
+      "importance_score": 70,
+      "home_team": {
+        "name": "Augsburg",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_augsburg.png",
+        "colors": ["#BA3733", "#FFFFFF"]
+      },
+      "away_team": {
+        "name": "Paderborn",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_paderborn.png",
+        "colors": ["#005CA9", "#000000"]
+      }
+    },
+    {
+      "match_id": "6313",
+      "date": "2026-12-19",
+      "time": "17:30",
+      "week": 14,
       "stadium": "MEWA Arena",
-      "importance_score": 78,
+      "importance_score": 73,
       "home_team": {
         "name": "Mainz",
         "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_mainz.png",
         "colors": ["#C3142D", "#FFFFFF"]
       },
       "away_team": {
+        "name": "Köln",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_köln.png",
+        "colors": ["#ED1C24", "#FFFFFF"]
+      }
+    },
+    {
+      "match_id": "6314",
+      "date": "2026-12-19",
+      "time": "17:30",
+      "week": 14,
+      "stadium": "URSAPHARM-Arena an der Kaiserlinde",
+      "importance_score": 72,
+      "home_team": {
+        "name": "SV Elversberg",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_elversberg.png",
+        "colors": ["#000000", "#FFFFFF"]
+      },
+      "away_team": {
+        "name": "Hamburg",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_hamburg.png",
+        "colors": ["#004B9B", "#FFFFFF"]
+      }
+    },
+    {
+      "match_id": "6315",
+      "date": "2026-12-19",
+      "time": "20:30",
+      "week": 14,
+      "stadium": "Red Bull Arena",
+      "importance_score": 96,
+      "home_team": {
+        "name": "Leipzig",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_rbl.png",
+        "colors": ["#DD0741", "#FFFFFF"]
+      },
+      "away_team": {
+        "name": "Dortmund",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_bvb.png",
+        "colors": ["#FDE100", "#000000"]
+      }
+    },
+    {
+      "match_id": "6316",
+      "date": "2026-12-20",
+      "time": "17:30",
+      "week": 14,
+      "stadium": "Europa-Park Stadion",
+      "importance_score": 82,
+      "home_team": {
         "name": "Freiburg",
         "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_freiburg.png",
         "colors": ["#E3000B", "#000000"]
+      },
+      "away_team": {
+        "name": "Stuttgart",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_stuttgart.png",
+        "colors": ["#E32219", "#FFFFFF"]
       }
     },
     {
-      "match_id": "6308",
-      "date": "2026-12-13",
+      "match_id": "6317",
+      "date": "2026-12-20",
       "time": "19:30",
-      "week": 13,
-      "stadium": "PreZero Arena",
-      "importance_score": 88,
+      "week": 14,
+      "stadium": "Stadion An der Alten Försterei",
+      "importance_score": 71,
       "home_team": {
+        "name": "U. Berlin",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_berlin.png",
+        "colors": ["#E3000B", "#FFFFFF"]
+      },
+      "away_team": {
         "name": "Hoffenheim",
         "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_hoffenheim.png",
         "colors": ["#1961B5", "#FFFFFF"]
-      },
-      "away_team": {
-        "name": "Bayern Münih",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_bayern.png",
-        "colors": ["#DC052D", "#FFFFFF"]
       }
     },
     {
-      "match_id": "6309",
-      "date": "2026-12-13",
+      "match_id": "6318",
+      "date": "2026-12-20",
       "time": "21:30",
-      "week": 13,
-      "stadium": "Weserstadion",
-      "importance_score": 87,
+      "week": 14,
+      "stadium": "Veltins-Arena",
+      "importance_score": 78,
       "home_team": {
-        "name": "Bremen",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_werder.png",
-        "colors": ["#008B45", "#FFFFFF"]
+        "name": "Schalke",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_schalke.png",
+        "colors": ["#004D9D", "#FFFFFF"]
       },
       "away_team": {
-        "name": "Leverkusen",
-        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_b04.png",
-        "colors": ["#E32219", "#000000"]
+        "name": "Gladbach",
+        "logo": "https://raw.githubusercontent.com/providedtroubleshoot/match.json/main/team_logos/logo_bmg.png",
+        "colors": ["#000000", "#FFFFFF"]
       }
     }
   ]
